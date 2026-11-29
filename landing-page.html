@@ -129,9 +129,41 @@ section {
 footer {
     background: #102a45;
     color: white;
-    text-align: center;
     padding: 20px;
     font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+footer strong {
+    text-align: left;
+}
+
+footer p {
+    text-align: center;
+    margin: 0;
+}
+
+.back-btn {
+    display: inline-block;
+    background: #f0bd55;
+    color: #163a5f;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer strong {
+    text-align: left;
+}
+
+footer p {
+    text-align: center;
+    margin: 0;
 }
 
 @media (max-width: 600px) {
@@ -238,7 +270,11 @@ footer {
 </main>
 
 <footer>
-    &copy; 2026 Hendry Digital. All rights reserved.
+    <strong>hendry.digital</strong>
+    <p>&copy; 2026 Hendry Digital. All rights reserved.</p>
+    <a href="https://hendrydigital7152.github.io/hendry-digital/" class="back-btn">
+        ← Kembali ke Hendry Digital
+    </a>
 </footer>
 
 </body>
