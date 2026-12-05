@@ -94,6 +94,19 @@ nav a {
   font-weight: bold;
 }
 
+.btn-bazaar {
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 3px #d6b45c;
+  }
+  50% {
+    box-shadow: 0 0 15px #e6c878;
+  }
+}
+  
 section {
   padding: 45px 20px;
   text-align: center;
@@ -187,9 +200,10 @@ Mari merayakan Natal 2026 dengan kasih, sukacita, persaudaraan, dan semangat ber
        class="agenda-img">
   <h3>6 Desember 2026</h3>
   <p>Bazaar Natal</p>
-  <a href="bazaar-natal.html" class="btn">
-    LIHAT SUSUNAN ACARA →
-  </a>
+  
+<a href="bazaar-natal.html" class="btn btn-bazaar">
+  LIHAT SUSUNAN ACARA →
+</a>
 </div>
 
 <div class="agenda-card">
