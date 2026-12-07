@@ -79,6 +79,19 @@ ul {
   margin-top: 20px;
 }
 
+.btn-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 6px 2px #d6b45c;
+  }
+  50% {
+    box-shadow: 0 0 25px 9px #e6c878;
+  }
+}
+  
 .anggaran-btn {
   display: block;
   background: #123d2b;
@@ -184,8 +197,8 @@ footer {
   <p><strong>Total: Rp500.000</strong></p>
 </div> 
 
-<a href="acnatal-des2026.html" class="btn">
-Kembali ke Agenda Natal
+<a href="acnatal-des2026.html" class="btn btn-glow">
+  ← Kembali ke Agenda Natal
 </a>
 
 </main>
