@@ -75,6 +75,19 @@ main {
     margin-top: 20px;
 }
 
+.btn-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 6px 2px #d6b45c;
+  }
+  50% {
+    box-shadow: 0 0 25px 9px #e6c878;
+  }
+}
+    
 .anggaran-btn {
     display: block;
     background: #123d2b;
@@ -186,9 +199,9 @@ footer {
 </div>
 
     <div class="kembali">
-        <a href="acnatal-des2026.html" class="btn">
-            Kembali ke Agenda Natal
-        </a>
+    <a href="acnatal-des2026.html" class="btn btn-glow">
+     ← Kembali ke Agenda Natal
+    </a>
     </div>
 
 </main>
