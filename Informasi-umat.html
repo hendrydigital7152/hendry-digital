@@ -93,6 +93,19 @@ main > h2 {
   font-weight: bold;
 }
 
+  .btn-glow {
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 6px 2px #d6b45c;
+  }
+  50% {
+    box-shadow: 0 0 25px 9px #e6c878;
+  }
+}
+  
 footer {
   background: #123d2b;
   color: #e6c878;
@@ -112,9 +125,9 @@ footer {
 </header>
 
 <nav>
-  <a href="acnatal-des2026.html">
-    Beranda
-  </a>
+  <a href="acnatal-des2026.html" class="btn btn-glow">
+  ← Kembali ke Beranda
+</a>
 </nav>
 
 <main>
