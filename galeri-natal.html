@@ -84,7 +84,7 @@ section > p {
   border-top: 1px solid #e3d5ad;
 }
 
-.kembali {
+.btn {
   display: inline-block;
   margin: 25px;
   padding: 12px 22px;
@@ -95,6 +95,19 @@ section > p {
   font-weight: bold;
 }
 
+.kembali {
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 6px 2px #d6b45c;
+  }
+  50% {
+    box-shadow: 0 0 25px 9px #e6c878;
+  }
+}
+ 
 footer {
   background: #123d2b;
   color: #e6c878;
@@ -125,10 +138,6 @@ footer {
   <p>LIGHT FOR OTHERS · PAROKI REGINA CAELI - PIK</p>
   <p>Terang Natal Dalam Keberagaman Nusantara</p>
 </header>
-
-<nav>
-  <a href="acnatal-des2026.html">Beranda</a>
-</nav>
 
 <section id="persiapan">
   <h2>Persiapan dan Kebersamaan Panitia</h2>
@@ -197,7 +206,7 @@ footer {
 
 <div style="text-align:center;">
   <a href="acnatal-des2026.html" class="kembali">
-    Kembali ke Beranda
+   ← Kembali ke Beranda
   </a>
 </div>
 
