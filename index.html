@@ -55,9 +55,30 @@ font-size:40px;
 animation:fadeIn 3s ease;
 }
 
-#home h1{
-position:relative;
-left:100px;
+.hero-container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:40px;
+max-width:1000px;
+margin:auto;
+}
+
+.hero-profile{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #D4AF37;
+}
+
+.hero-text{
+max-width:600px;
+text-align:left;
+}
+
+.hero-text h1{
+font-size:40px;
 }
          
 @keyframes fadeIn{
@@ -218,14 +239,18 @@ margin:0;
 <li><a href="#portfolio">Portfolio</a></li>
 <li><a href="#kontak">Kontak</a></li>
 </ul>
-
-<img src="images/profile-hendry.png"
-class="profile-img"
-alt="Hendry Digital">
          
 </nav>
 
 <section id="home">
+
+<div class="hero-container">
+
+<img src="images/profile-hendry.png"
+class="hero-profile"
+alt="Hendry Digital">
+
+<div class="hero-text">
 
 <h1>Solusi Digital untuk Bisnis Anda</h1>
 
@@ -233,8 +258,10 @@ alt="Hendry Digital">
 Kami membantu perusahaan membangun website profesional, modern, dan terpercaya.
 </p>
 
+<button onclick="location.href='#kontak'">Hubungi Kami</button>
 
-<button onclick="location.href='#kontak' ">Hubungi Kami</button>
+</div>
+</div>
 
 </section>
 
@@ -350,7 +377,6 @@ target="_blank">
 </a>
 
 </div>
-
 
 
 </div>
