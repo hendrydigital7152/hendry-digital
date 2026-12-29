@@ -153,6 +153,25 @@ ul {
     grid-template-columns: 1fr;
   }
 }
+
+/* FOTO DIPERBESAR */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  background: #000000e8;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.lightbox img {
+  max-width: 95%;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
   
 footer {
   background: #123d2b;
