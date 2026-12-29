@@ -281,6 +281,11 @@ footer {
   hc-creation
 </div>
 
+<div class="lightbox" id="lightbox" onclick="tutupFoto()">
+  <img id="fotoBesar" src="" alt="Foto Malam Natal"
+       onclick="event.stopPropagation()">
+</div>
+  
 <script>
 // GALERI FOTO MALAM NATAL
 const daftarFoto = Array.from({length: 15}, (_, i) =>
