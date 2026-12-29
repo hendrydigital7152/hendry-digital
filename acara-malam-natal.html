@@ -324,6 +324,15 @@ for (let i = 1; i <= 3; i++) {
   video.controls = true;
   video.preload = "metadata";
   video.playsInline = true;
+
+  video.onloadedmetadata = () => {
+    if (video.videoWidth > video.videoHeight) {
+      video.classList.add("horizontal");
+    } else {
+      video.classList.add("vertical");
+    }
+  };
+
   galeriVideo.appendChild(video);
 }
 
