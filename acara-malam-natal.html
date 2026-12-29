@@ -299,8 +299,19 @@ daftarFoto.forEach(nama => {
   img.src = "images/" + nama;
   img.alt = "Dokumentasi Malam Natal";
   img.loading = "lazy";
+
+  img.onclick = () => {
+    document.getElementById("fotoBesar").src = img.src;
+    document.getElementById("lightbox").style.display = "flex";
+  };
+
   galeriFoto.appendChild(img);
 });
+
+// TUTUP FOTO BESAR
+function tutupFoto() {
+  document.getElementById("lightbox").style.display = "none";
+}
 
 // GALERI VIDEO MALAM NATAL
 const galeriVideo = document.getElementById("galeriVideo");
