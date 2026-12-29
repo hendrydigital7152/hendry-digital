@@ -263,6 +263,34 @@ footer {
 </div>
 
 <script>
+// GALERI FOTO MALAM NATAL
+const daftarFoto = Array.from({length: 15}, (_, i) =>
+  `manat-f${i + 1}.jpg`
+);
+
+const galeriFoto = document.getElementById("galeriFotoContainer");
+
+daftarFoto.forEach(nama => {
+  const img = document.createElement("img");
+  img.src = "images/" + nama;
+  img.alt = "Dokumentasi Malam Natal";
+  img.loading = "lazy";
+  galeriFoto.appendChild(img);
+});
+
+// GALERI VIDEO MALAM NATAL
+const galeriVideo = document.getElementById("galeriVideo");
+
+for (let i = 1; i <= 3; i++) {
+  const video = document.createElement("video");
+  video.src = `images/manat-v${i}.mp4`;
+  video.controls = true;
+  video.preload = "metadata";
+  video.playsInline = true;
+  galeriVideo.appendChild(video);
+}
+
+// ANGGARAN MALAM NATAL
 function toggleAnggaran() {
   const box = document.getElementById("anggaran");
 
