@@ -291,14 +291,62 @@ footer {
 </div>
     
 <script>
-function toggleAnggaran() {
-    const box = document.getElementById("anggaran");
+// GALERI FOTO BIA/DIA
+const daftarFoto = Array.from({length: 8}, (_, i) =>
+  `bia-f${i + 1}.jpg`
+);
 
-    if (box.style.display === "block") {
-        box.style.display = "none";
+const galeriFoto = document.getElementById("galeriFotoContainer");
+
+daftarFoto.forEach(nama => {
+  const img = document.createElement("img");
+  img.src = "images/" + nama;
+  img.alt = "Dokumentasi Natal BIA/DIA";
+  img.loading = "lazy";
+
+  img.onclick = () => {
+    document.getElementById("fotoBesar").src = img.src;
+    document.getElementById("lightbox").style.display = "flex";
+  };
+
+  galeriFoto.appendChild(img);
+});
+
+// GALERI VIDEO BIA/DIA
+const galeriVideo = document.getElementById("galeriVideo");
+
+for (let i = 1; i <= 2; i++) {
+  const video = document.createElement("video");
+  video.src = `images/bia-v${i}.mp4`;
+  video.controls = true;
+  video.preload = "metadata";
+  video.playsInline = true;
+
+  video.onloadedmetadata = () => {
+    if (video.videoWidth > video.videoHeight) {
+      video.classList.add("horizontal");
     } else {
-        box.style.display = "block";
+      video.classList.add("vertical");
     }
+  };
+
+  galeriVideo.appendChild(video);
+}
+
+// TUTUP FOTO BESAR
+function tutupFoto() {
+  document.getElementById("lightbox").style.display = "none";
+}
+
+// ANGGARAN
+function toggleAnggaran() {
+  const box = document.getElementById("anggaran");
+
+  if (box.style.display === "block") {
+    box.style.display = "none";
+  } else {
+    box.style.display = "block";
+  }
 }
 </script>
     
