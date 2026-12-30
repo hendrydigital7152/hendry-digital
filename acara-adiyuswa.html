@@ -446,7 +446,61 @@ footer {
 
 <div class="credit">hc-creation</div>
 
+<!-- LIGHTBOX FOTO -->
+<div class="lightbox" id="lightbox" onclick="tutupFoto()">
+  <img id="fotoBesar" src="" alt="Foto Natal Adiyuswa"
+       onclick="event.stopPropagation()">
+</div>
+  
 <script>
+// GALERI FOTO ADIYUSWA
+const daftarFoto = Array.from({length: 12}, (_, i) =>
+  `adi-f${i + 1}.jpg`
+);
+
+const galeriFoto = document.getElementById("galeriFotoContainer");
+
+daftarFoto.forEach(nama => {
+  const img = document.createElement("img");
+  img.src = "images/" + nama;
+  img.alt = "Dokumentasi Natal Adiyuswa";
+  img.loading = "lazy";
+
+  img.onclick = () => {
+    document.getElementById("fotoBesar").src = img.src;
+    document.getElementById("lightbox").style.display = "flex";
+  };
+
+  galeriFoto.appendChild(img);
+});
+
+// GALERI VIDEO ADIYUSWA
+const galeriVideo = document.getElementById("galeriVideo");
+
+for (let i = 1; i <= 4; i++) {
+  const video = document.createElement("video");
+  video.src = `images/adi-v${i}.mp4`;
+  video.controls = true;
+  video.preload = "metadata";
+  video.playsInline = true;
+
+  video.onloadedmetadata = () => {
+    if (video.videoWidth > video.videoHeight) {
+      video.classList.add("horizontal");
+    } else {
+      video.classList.add("vertical");
+    }
+  };
+
+  galeriVideo.appendChild(video);
+}
+
+// TUTUP FOTO BESAR
+function tutupFoto() {
+  document.getElementById("lightbox").style.display = "none";
+}
+
+// ANGGARAN
 function toggleAnggaran() {
   const box = document.getElementById("anggaran");
 
